@@ -1,0 +1,54 @@
+Stack Captions  ·  Local review
+
+Standalone Chrome extension (Mac or Windows, no desktop app required)
+Unzip Stack Captions-Chrome.zip into a folder, then visit chrome://extensions.
+Enable Developer mode, click Load unpacked and select the folder containing
+manifest.json. Pin Stack Captions. Enable CC on the video and use:
+  Alt/Option + Shift + 8   mark start, then press again to download
+  Alt/Option + Shift + 9   enter times (or click the extension icon)
+Check chrome://extensions/shortcuts to change the keys. Keep the tab visible
+while it seeks through the scene. It restores the original playback position
+afterwards. The PNG goes to Chrome's download location. The extension uses
+native subtitle tracks, attached SRT/VTT files, or samples visible HTML
+captions on selected players. Cross-origin and protected players can block
+frame access. The Windows Browser Link below is a separate desktop connector.
+
+Mac (Apple silicon)
+Open Stack Captions.app. For shortcuts, enable “Allow JavaScript from Apple Events”
+in Chrome under View > Developer or Safari under Develop. To show Develop in
+Safari, enable “Show features for web developers” in Settings > Advanced.
+Allow the macOS Automation prompt for the browser when you first use it.
+This browser setting permits JavaScript from apps with Automation access;
+you can turn it off and paste links into the window instead.
+
+Windows 10/11 (x64)
+Extract the entire ZIP and run Stack Captions.exe. Keep the runtime folder
+beside it. In Chrome open chrome://extensions or in Edge open edge://extensions.
+Enable Developer mode, click Load unpacked, and select the extension folder
+beside the EXE. Repeat for each browser. If a shortcut is unavailable, assign
+it on the browser's Extensions > Keyboard shortcuts page. Clicking the
+extension icon also opens the range window. The tray app must be running.
+If Windows reports MSVCP140.dll is missing, install Microsoft's current
+Visual C++ x64 Redistributable: https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+While watching a video
+Use Control (not Command on Mac) + Shift + 8 to mark the start. The tray
+icon turns amber. Play or seek forward and press the same combination again
+to save. A different video starts a new mark. Use the tray menu to clear it.
+Control + Shift + 9 opens the form at the current time. Edit either time,
+then click Generate PNG. You can use 84, 1:24 or 0:01:24.500. After marking
+a start, this shortcut fills in the end with the current playback time.
+
+Open the window from the menu bar or system tray to paste a video URL manually.
+The PNG opens when ready and stays in Pictures / Stack Captions. Closing the
+window keeps the utility running; quit from the tray menu.
+
+Supported sources
+Use a public, downloadable, seekable video with timed subtitles. For an
+embedded player, open the source site directly. Enable subtitles before
+capturing, or select a matching UTF-8 SRT/VTT file on the original timeline.
+On direct file links the whole video is downloaded temporarily. For video
+pages, yt-dlp requests the excerpt. The app does not import browser cookies.
+Private, DRM-protected, live or unsupported sites can fail. No automatic OCR
+for text burned into the picture. If installed, local Whisper can be selected
+when timed captions are missing; Whisper may download a model on first use.
