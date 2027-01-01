@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Stack Captions · Browser Link",
+  "version": "0.1.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvPNcfmlranoFjLsvXRg99bgeevQoqvV8DLdZGC0QQx94tEqheP80+CwI6/IyOXZA3WLLm6FU3X6hCm4xe2GiJiEiqu/E4+EhFUImTGM5/Qd5YoGQupkVO/Wc2avajKxIMzbHP4irCWhzpKz0IMacKA2zi5S8024QsheJerVdRVJJJKLewQsfYb2RV0+QoQdEKS7KpG/G8GKuHleVzQuXM1hmbqR46NsyrcJ2iiHyDZKxKxco0qoXQLfAZjdSoPQGZ8owXbtWnChtzTM2hZ4+p4K8YXLxNNGjiqwwRQXW88xM3XC3w0YwAJ6WYhDWKHjcF8+KHBtBdmXOkEwM0WowzwIDAQAB",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://127.0.0.1:47638/*"],
+  "action": {"default_title": "Enter a caption range"},
+  "background": {"service_worker": "worker.js"},
+  "commands": {
+    "mark": {"suggested_key": {"default": "Ctrl+Shift+8"}, "description": "Mark start, then mark end and generate"},
+    "range": {"suggested_key": {"default": "Ctrl+Shift+9"}, "description": "Enter a range"}
+  }
+}

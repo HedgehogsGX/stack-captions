@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Stack Captions",
+  "description": "Turn the current video's captions into a single PNG, right in this tab.",
+  "version": "0.1.0",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_title": "Stack Captions · Enter a range"},
+  "icons": {"128": "icon.png"},
+  "background": {"service_worker": "worker.js"},
+  "commands": {
+    "mark": {"suggested_key": {"default": "Alt+Shift+8"}, "description": "Mark start, then end and download"},
+    "range": {"suggested_key": {"default": "Alt+Shift+9"}, "description": "Enter a range"}
+  }
+}
