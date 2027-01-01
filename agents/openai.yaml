@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stack Captions"
+  short_description: "Turn a video time range into one tall subtitle image"
+  default_prompt: "Use $stack-captions with this video or link and my start and end times to make one long image in the original caption languages."
